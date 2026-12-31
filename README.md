@@ -32,7 +32,7 @@ Operations Analyst working with workflow automations, APIs, SFTP/EDI integration
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
@@ -41,9 +41,9 @@ Operations Analyst working with workflow automations, APIs, SFTP/EDI integration
 
 ### 🚀 Featured Projects
 
-- **[datapilot](https://github.com/saculna/datapilot)** — Sales dashboard built with Streamlit featuring an LLM chat for data Q&A and automated duplicate record cleanup (`Python`, `Streamlit`).
-- **[Detec-o-de-anomalias-em-transa-es-em-Python](https://github.com/saculna/Detec-o-de-anomalias-em-transa-es-em-Python)** — Transaction anomaly detection and data management workflow in Jupyter Notebook (`Python`, `Jupyter Notebook`).
-- **[Hello_Bank_G6](https://github.com/saculna/Hello_Bank_G6)** — Banking data management system handling customer records, balance updates, and withdrawal/deposit flows (`Java`).
+- **[DataPilot](https://github.com/saculna/datapilot)** — Sales dashboard built with Streamlit featuring an LLM chat for data Q&A and automated duplicate record cleanup (`Python`, `Streamlit`).
+- **[Transaction Anomaly Detection](https://github.com/saculna/Detec-o-de-anomalias-em-transa-es-em-Python)** — Transaction anomaly detection and data management workflow in Jupyter Notebook (`Python`, `Jupyter Notebook`).
+- **[Hello Bank G6](https://github.com/saculna/Hello_Bank_G6)** — Banking data management system handling customer records, balance updates, and withdrawal/deposit flows (`Java`).
 
 ---
 
