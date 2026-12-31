@@ -2,7 +2,7 @@
 
 ### Hi there, I'm Lucas Andrade 👋
 
-Operations Analyst working with workflow automations, APIs, Python, data analysis (`pandas`, `matplotlib`/`pyplot`), and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
+Operations Analyst working with workflow automations, APIs, SFTP/EDI integrations, Python, data analysis (`pandas`, `matplotlib`/`pyplot`), BI reporting (Looker Studio / Excel), and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
 
 ---
 
@@ -16,6 +16,16 @@ Operations Analyst working with workflow automations, APIs, Python, data analysi
   <img alt="saculna-Matplotlib" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" />
   &nbsp;&nbsp;&nbsp;
   <img alt="saculna-Streamlit" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Looker Studio" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+  <img src="https://img.shields.io/badge/SFTP%20%2F%20EDI-1F2937?style=for-the-badge&logo=files&logoColor=white" alt="SFTP / EDI" />
 </p>
 
 ---
