@@ -4,29 +4,21 @@
 
 Operations Analyst working with workflow automations, APIs, Python, data analysis (`pandas`, `matplotlib`/`pyplot`), and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
 
-<br />
-
 ---
-
-<br />
 
 ### 🛠️ Technologies & Tools
 
 <p>
   <img alt="saculna-Python" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
   &nbsp;&nbsp;&nbsp;
-  <img alt="saculna-Pandas" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" />
+  <img alt="saculna-Pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   &nbsp;&nbsp;&nbsp;
   <img alt="saculna-Matplotlib" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" />
   &nbsp;&nbsp;&nbsp;
   <img alt="saculna-Streamlit" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" />
 </p>
 
-<br />
-
 ---
-
-<br />
 
 ### 📊 Statistics
 
@@ -36,29 +28,15 @@ Operations Analyst working with workflow automations, APIs, Python, data analysi
   <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=saculna&layout=compact&langs_count=7&theme=dark" alt="Top Languages" />
 </p>
 
-<br />
-
 ---
-
-<br />
 
 ### 📱 Contact
 
 <p>
-  <a href="mailto:lucasnunesa22@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/lucasnunesa22/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <a href="mailto:lucasnunesa22@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/lucasnunesa22/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<br />
-
 ---
-
-<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saculna/saculna/output/github-contribution-grid-snake-dark.svg" />
