@@ -3,11 +3,6 @@
 
 ### Hi there, I'am Lucas Andrade 👋
 
-<div align="center">
-  <img height="150em" src="https://github-stats-extended.vercel.app/api?username=saculna&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
-  <img height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=saculna&layout=compact&langs_count=7&theme=dark" />
-</div>
-
   ### 🛠️ Technologies & Tools
 
 <div style="display: inline_block"><br>
