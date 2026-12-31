@@ -9,13 +9,10 @@ Operations Analyst working with workflow automations, APIs, SFTP/EDI integration
 ### 🛠️ Technologies & Tools
 
 <p>
-  <img alt="saculna-Python" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
-  &nbsp;&nbsp;&nbsp;
-  <img alt="saculna-Pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  &nbsp;&nbsp;&nbsp;
-  <img alt="saculna-Matplotlib" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" />
-  &nbsp;&nbsp;&nbsp;
-  <img alt="saculna-Streamlit" height="36" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 
 <p>
@@ -35,10 +32,18 @@ Operations Analyst working with workflow automations, APIs, SFTP/EDI integration
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
+
+---
+
+### 🚀 Featured Projects
+
+- **[datapilot](https://github.com/saculna/datapilot)** — Sales dashboard built with Streamlit featuring an LLM chat for data Q&A and automated duplicate record cleanup (`Python`, `Streamlit`).
+- **[Detec-o-de-anomalias-em-transa-es-em-Python](https://github.com/saculna/Detec-o-de-anomalias-em-transa-es-em-Python)** — Transaction anomaly detection and data management workflow in Jupyter Notebook (`Python`, `Jupyter Notebook`).
+- **[Hello_Bank_G6](https://github.com/saculna/Hello_Bank_G6)** — Banking data management system handling customer records, balance updates, and withdrawal/deposit flows (`Java`).
 
 ---
 
