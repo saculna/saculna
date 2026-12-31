@@ -2,7 +2,7 @@
 
 ### Hi there, I'm Lucas Andrade 👋
 
-Operations Analyst working with workflow automations, APIs, SFTP/EDI integrations, Python, data analysis (`pandas`, `matplotlib`/`pyplot`), BI reporting (Looker Studio / Excel), and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
+Operations Analyst working with workflow automations, APIs, SFTP/EDI integrations, Python, data analysis (`pandas`, `matplotlib`/`pyplot`), BI reporting (Looker Studio / Excel), observability (New Relic, Grafana), AWS, and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
 
 ---
 
@@ -21,11 +21,23 @@ Operations Analyst working with workflow automations, APIs, SFTP/EDI integration
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
   <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Looker Studio" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
   <img src="https://img.shields.io/badge/SFTP%20%2F%20EDI-1F2937?style=for-the-badge&logo=files&logoColor=white" alt="SFTP / EDI" />
+  <img src="https://img.shields.io/badge/New%20Relic-1CE783?style=for-the-badge&logo=newrelic&logoColor=black" alt="New Relic" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
