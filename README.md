@@ -2,7 +2,7 @@
 
 ### Hi there, I'm Lucas Andrade 👋
 
-Operations Analyst working with Python, data analysis (`pandas`, `matplotlib`/`pyplot`), and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
+Operations Analyst working with workflow automations, APIs, Python, data analysis (`pandas`, `matplotlib`/`pyplot`), and interactive apps (`Streamlit`). Outside of work, I'm into sports (especially football), animals in general, cars, gaming, and—obviously—tech.
 
 <br />
 
